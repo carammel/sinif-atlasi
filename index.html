@@ -3944,6 +3944,67 @@
 
     window.addEventListener('DOMContentLoaded', initApp);
   </script>
+<!-- 2027 Sınıf Üyelik Sabit Alt Banner -->
+<style>
+  .uyelik-banner {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 9999;
+    background: #1B4D6B;
+    color: #FAF6EE;
+    border-top: 2px solid #B5893D;
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.18);
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  .uyelik-banner-btn {
+    background: #B5893D;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+    transition: opacity 0.2s ease;
+  }
+  .uyelik-banner-btn:hover {
+    opacity: 0.9;
+  }
+  .uyelik-banner-close {
+    background: transparent;
+    border: none;
+    color: #FAF6EE;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 2px 6px;
+    opacity: 0.75;
+    margin-left: 4px;
+  }
+  .uyelik-banner-close:hover {
+    opacity: 1;
+  }
+  body {
+    padding-bottom: 64px;
+  }
+</style>
+
+<div id="uyelikBanner" class="uyelik-banner" role="region" aria-label="2027 Sınıf Üyeliği">
+  <span>🏛️ 2027 dönemi Eski Yunanca sınıf grubuna katılmak ister misiniz?</span>
+  <a href="https://omerorhanaygun.com/uyelik" target="_blank" rel="noopener noreferrer" class="uyelik-banner-btn">
+    Üyelik ve Detaylar →
+  </a>
+  <button type="button" class="uyelik-banner-close" aria-label="Bannerı kapat" onclick="document.getElementById('uyelikBanner').style.display='none'">×</button>
+</div>
+
 </body>
 
 </html>
